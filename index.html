@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HexaByte Soluciones — Tecnología para tu negocio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                <span class="logo-text">HexaByte</span>
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Soluciones <span class="highlight">Tecnológicas</span> para tu Negocio</h1>
+                <p>Transformamos tus ideas en soluciones digitales. Desarrollo web, soporte técnico, consultoría y más — todo lo que tu empresa necesita para crecer en el mundo digital.</p>
+                <a href="#contacto" class="btn btn-primary">Contáctanos</a>
+                <a href="#servicios" class="btn btn-outline">Ver Servicios</a>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-shape"></div>
+                <div class="code-window">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="code-body">
+                        <pre><span class="code-keyword">const</span> <span class="code-func">soluciones</span> = {</pre>
+                        <pre>  web: <span class="code-string">"Desarrollo"</span>,</pre>
+                        <pre>  cloud: <span class="code-string">"Infraestructura"</span>,</pre>
+                        <pre>  soporte: <span class="code-string">"24/7"</span>,</pre>
+                        <pre>  innovacion: <span class="code-string">"Constante"</span></pre>
+                        <pre>};</pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-decoration"></div>
+    </section>
+
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Servicios</span>
+                <h2>Todo lo que tu negocio necesita</h2>
+                <p>Ofrecemos soluciones completas de tecnología para impulsar tu empresa al siguiente nivel.</p>
+            </div>
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2"/>
+                            <path d="M8 21h8M12 17v4"/>
+                        </svg>
+                    </div>
+                    <h3>Desarrollo Web & App</h3>
+                    <p>Creamos sitios web, tiendas online y aplicaciones a medida, modernas y optimizadas para resultados reales.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Ciberseguridad</h3>
+                    <p>Protegemos tu infraestructura digital con auditorías, firewalls y protocolos de seguridad avanzados.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+                        </svg>
+                    </div>
+                    <h3>Cloud & Infraestructura</h3>
+                    <p>Implementamos soluciones en la nube (AWS, Azure, GCP) para escalar tu negocio sin límites.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                        </svg>
+                    </div>
+                    <h3>Soporte Técnico 24/7</h3>
+                    <p>Soporte técnico remoto y presencial en Perú. Resolvemos tus problemas tecnológicos al instante.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                        </svg>
+                    </div>
+                    <h3>Consultoría Tecnológica</h3>
+                    <p>Asesoramos tu negocio en transformación digital, optimización de procesos y adopción de nuevas tecnologías.</p>
+                </div>
+                <div class="servicio-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                        </svg>
+                    </div>
+                    <h3>Marketing Digital</h3>
+                    <p>Estrategias de SEO, SEM y redes sociales para aumentar tu presencia online y atraer más clientes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonios" class="testimonios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Testimonios</span>
+                <h2>Lo que dicen nuestros clientes</h2>
+                <p>La satisfacción de nuestros clientes es nuestra mejor carta de presentación.</p>
+            </div>
+            <div class="testimonios-grid">
+                <div class="testimonio-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonio-text">"HexaByte transformó por completo nuestra presencia digital. Nuestras ventas online aumentaron un 200% en los primeros 3 meses. Altamente recomendados."</p>
+                    <div class="testimonio-author">
+                        <div class="author-avatar" style="background: #0ea5e9;">CG</div>
+                        <div>
+                            <h4>Carlos Gutiérrez</h4>
+                            <span>CEO — TechStore Perú</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonio-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonio-text">"El soporte técnico 24/7 nos salvó en más de una ocasión. Su equipo es rápido, profesional y siempre dispuesto a ayudar. Un servicio excepcional."</p>
+                    <div class="testimonio-author">
+                        <div class="author-avatar" style="background: #6366f1;">ML</div>
+                        <div>
+                            <h4>María López</h4>
+                            <span>Directora de Operaciones — InnovaCorp</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonio-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonio-text">"Nos ayudaron a migrar toda nuestra infraestructura a la nube de forma segura y eficiente. Redujimos costos un 40%. Un partner tecnológico de confianza."</p>
+                    <div class="testimonio-author">
+                        <div class="author-avatar" style="background: #14b8a6;">RP</div>
+                        <div>
+                            <h4>Ricardo Paredes</h4>
+                            <span>CTO — DataFlow Analytics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Contacto</span>
+                <h2>Hablemos de tu proyecto</h2>
+                <p>Cuéntanos en qué podemos ayudarte y te responderemos a la brevedad.</p>
+            </div>
+            <div class="contacto-wrapper">
+                <form class="contacto-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="nombre" placeholder="Nombre completo" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Correo electrónico" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="telefono" placeholder="Teléfono">
+                    </div>
+                    <div class="form-group">
+                        <select id="servicio">
+                            <option value="">Selecciona un servicio</option>
+                            <option value="web">Desarrollo Web & App</option>
+                            <option value="ciberseguridad">Ciberseguridad</option>
+                            <option value="cloud">Cloud & Infraestructura</option>
+                            <option value="soporte">Soporte Técnico</option>
+                            <option value="consultoria">Consultoría</option>
+                            <option value="marketing">Marketing Digital</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="mensaje" placeholder="Cuéntanos sobre tu proyecto..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Enviar mensaje</button>
+                </form>
+                <div class="contacto-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <a href="tel:945300292">945 300 292</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Correo Electrónico</h4>
+                            <a href="mailto:fer250423@gmail.com">fer250423@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <span>Perú</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">&lt;/&gt;</span>
+                <span class="logo-text">HexaByte</span>
+                <p>Soluciones tecnológicas para impulsar tu negocio.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Enlaces rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contacto</h4>
+                <p>Tel: 945 300 292</p>
+                <p>Email: fer250423@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 HexaByte Soluciones. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
